@@ -1,0 +1,6 @@
+{
+  "name": "Sehgal Tour & Travels",
+  "description": "Trusted travel agency in Janakpuri, New Delhi offering comfortable, safe, and stress-free ride bookings and journey planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
